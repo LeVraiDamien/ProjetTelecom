@@ -3,7 +3,7 @@
 
 **Author:** Damien Guffon — Esisar
 **Environment:** WSL2 (Ubuntu 24.04), Docker Compose, Open5GS 2.7.5 + UERANSIM 3.2.6 from [Gradiant/openverso-images](https://github.com/Gradiant/openverso-images)
-**Status:** Steps 1, 2 and 3 complete. Full analysis with every log excerpt and table: [REPORT-detailed.md](REPORT-detailed.md).
+**Status:** Steps 1, 2 and 3 complete.
 
 ---
 
@@ -218,7 +218,7 @@ Each impairment window lines up with the change in the measurement panels, and e
 - cAdvisor exposes only VM-level CPU here; UPF N3 packet counters stay at 0 and are not used.
 - Open question on TCP under delay on N3 (§4.3).
 
-Observation methods used: packet captures (protocol behaviour, loss location), NF logs (procedures, failure causes), active measurements (performance), Prometheus/Grafana (time correlation with 5G state). Their individual limits are detailed in [REPORT-detailed.md §6](REPORT-detailed.md#6-observation-methods-purpose-and-limitations).
+Observation methods used: packet captures (protocol behaviour, loss location), NF logs (procedures, failure causes), active measurements (performance), Prometheus/Grafana (time correlation with 5G state).
 
 ---
 
